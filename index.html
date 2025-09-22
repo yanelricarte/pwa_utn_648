@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intro JS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Bloc de notas DOM <small class="muted">- practicando <code>document</code></small></h1>
+
+    <div>
+      <section class="card">
+        <h2>Agregar nota</h2>
+        <form id="noteForm">
+          <div>
+            <label for="title">Título</label>
+            <input id="title" name="title" type="text" placeholder="Recordar enviar informe" required />
+          </div>
+          <div>
+            <label for="content">Contenido</label>
+            <textarea id="content" name="content" cols="30" rows="10" placeholder="Detalles de la nota" required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="primary">Agregar</button>
+            <button type="button" id="clearForm">Limpiar</button>
+          </div>
+          <p id="formFeedback" class="muted"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Notas <span id="counter" class="muted">(0)</span></h2>
+        <div id="notes" class="notes" aria-live="polite"></div>
+        <p id="emptyState" class="muted">No hay notas todavía. ¡Agregá la primera! 😊</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>Página prueba</footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
