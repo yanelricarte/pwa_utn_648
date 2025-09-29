@@ -22,7 +22,7 @@
 4. **Contrato AJAX (Fetch API)**  
    - **GET** (`loadNotes`): pide a `api/api.php` un **JSON array** `[{id,title,content}, ...]` y pinta las notas.  
    - **POST** (`saveNoteAJAX`): envía `{title, content}` en JSON y espera la **nota creada** `{id,title,content}` para agregarla al DOM.
-   - Hoy estas llamadas **fallarán** (404/500) porque `api.php` **no existe todavía**. Lo manejamos con mensajes claros para el alumno.
+   - Hoy estas llamadas **fallarán** (404/500) porque `api.php` **no existe todavía**. 
 
 5. **Eventos**  
    - **submit** del formulario: valida, muestra “Guardando…”, dispara el POST (cuando exista el backend), agrega la nota al DOM y resetea.  
